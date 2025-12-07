@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Project 1 – Global</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <link rel="stylesheet" href="../assets/css/custom.css">
+</head>
+<body>
+
+<div class="perspective effect-rotate-left">
+  <div class="container"><div class="outer-nav--return"></div>
+    <div id="viewport" class="l-viewport-project">
+      <div class="l-wrapper">
+        <!-- HEADER -->
+        <header class="header">
+          <a class="header--logo" href="../index.html"></a>
+          <button class="header--cta cta">Contact me</button>
+          <div class="header--nav-toggle"><span></span></div>
+        </header>
+
+
+        <!-- MAIN CONTENT -->
+        <ul class="l-main-content main-content">
+            <div class="intro">
+              <div class="intro--banner">
+                <h1> Sequential learning - Recommandation using LinUCB</h1>
+              </div>
+            </div>
+  <div class="intro">
+  <section id="movie-recommender" class="project">
+  <h2>Personalized Movie Recommender</h2>
+  <p>
+    A prototype recommendation system that models movie suggestions as a cascading bandit problem and
+    maps MovieLens ratings to click probabilities to simulate user engagement. 
+  </p>
+
+  <h3>What I built</h3>
+  <p>
+    Implemented and evaluated a contextual bandit approach (LinUCB) for recommending a list of K movies,
+    comparing the standard model with versions that use pretrained embeddings to capture nonlinear user–item interactions.
+  </p>
+
+  <h3>Key results</h3>
+  <ul>
+    <li>Embedding movie/user features improved recommendation performance versus raw features.</li>
+    <li>Tuned exploration parameter (α) — best balance observed around 0.4–0.7 for this dataset.</li>
+    <li>Moderate embedding sizes (16–32) yielded the lowest cumulative regret in experiments.</li>
+  </ul>
+
+  <h3>Tech & approach</h3>
+  <p>
+    Simulated cascading user behavior from MovieLens ratings (mapped to click probabilities), used LinUCB
+    as the learning algorithm, and experimented with pretrained encoders for feature embeddings.
+  </p>
+
+  </section>
+  <div class="intro--options">
+  <a href="../index.html#work">
+    <h3>Back to Projects</h3>
+    <p>Click here to return to all projects</p>
+  </a>
+  <a href="/projets/recommandation_project.zip" download>
+<h3>More information</h3>
+<p>Click here to download the report and the notebook</p>
+</a>
+</div>
+  </div>
+
+
+            
+            
+
+    
+
+    
+ 
+
+  <ul class="outer-nav">
+    <li>Home</li>
+    <li class="is-active">Project</li>
+    <li>Contact</li>
+  </ul>
+</div>
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.2.4/jquery.min.js"></script>
+<!-- <script src="../assets/js/functions-min.js"></script> -->
+</body>
+</html>

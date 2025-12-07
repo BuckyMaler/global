@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Project 1 – Global</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <link rel="stylesheet" href="../assets/css/custom.css">
+</head>
+<body>
+
+<div class="perspective effect-rotate-left">
+  <div class="container"><div class="outer-nav--return"></div>
+    <div id="viewport" class="l-viewport-project">
+      <div class="l-wrapper">
+        <!-- HEADER -->
+        <header class="header">
+          <a class="header--logo" href="../index.html"></a>
+          <button class="header--cta cta">Contact me</button>
+          <div class="header--nav-toggle"><span></span></div>
+        </header>
+
+
+        <!-- MAIN CONTENT -->
+        <ul class="l-main-content main-content">
+            <div class="intro">
+              <div class="intro--banner">
+                <h1> Computer vision - ViT for human recognition</h1>
+              </div>
+            </div>
+  <div class="intro">
+<section id="detr-people-counting" class="project">
+  <h2>DETR-Based People Counting System</h2>
+
+  <p>
+    During my internship, I implemented and improved a <strong>DETR (Detection Transformer)</strong> model
+    to automatically count people in indoor environments. The goal was to support the estimation of room
+    occupancy from CO₂ sensors by providing an accurate, real-time ground-truth counting method using
+    computer vision.
+  </p>
+
+  <h3>What I built</h3>
+  <p>
+    I developed the baseline DETR architecture, integrated recent improvements from research, and tested
+    the model on images collected with a Raspberry Pi. My work focused on object detection, bounding-box
+    matching, and evaluation through <strong>mAP (mean average precision)</strong>.
+  </p>
+
+  <h3>Main steps</h3>
+  <ul>
+    <li><strong>Data collection:</strong> images from 6 rooms with 1–10 people present, captured in varied conditions.</li>
+    <li><strong>Training strategy:</strong> COCO pre-training, fine-tuning on custom datasets, and a final
+        experiment using a separated test room.</li>
+    <li><strong>DETR implementation:</strong> transformer encoder–decoder, attention mechanism, GIoU & classification losses.</li>
+    <li><strong>Evaluation:</strong> prediction–ground-truth matching, threshold analysis, confusion matrices.</li>
+  </ul>
+
+  <h3>Key results</h3>
+  <ul>
+    <li>The fine-tuned DETR model significantly improved detection performance over the COCO baseline.</li>
+    <li>Attention visualizations highlight DETR’s ability to interpret spatial relationships.</li>
+    <li>mAP curves across thresholds provided insights into robustness and prediction quality.</li>
+  </ul>
+
+  <h3>Tech & approach</h3>
+  <p>
+    Implemented using <strong>Python, PyTorch, and transformer-based computer vision</strong>.
+    The project strengthened my understanding of attention mechanisms, bounding-box regression,
+    and end-to-end deep learning pipelines for real-world deployment.
+  </p>
+
+</section>
+
+
+  <div class="intro--options">
+  <a href="../index.html#work" class="go-work">
+    <h3>Back to Projects</h3>
+    <p>Click here to return to all projects</p>
+  </a>
+  <a href="/projets/pres_internship_paul.pdf" download>
+<h3>More information</h3>
+<p>Click here to download the presentation slides</p>
+</a>
+</div>
+  </div>
+
+
+            
+            
+
+    
+
+    
+ 
+
+  <ul class="outer-nav">
+    <li>Home</li>
+    <li class="is-active">Project</li>
+    <li>Contact</li>
+  </ul>
+</div>
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.2.4/jquery.min.js"></script>
+<!-- <script src="../assets/js/functions-min.js"></script> -->
+</body>
+</html>

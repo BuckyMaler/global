@@ -1,0 +1,141 @@
+/* ===== Filter Buttons ===== */
+.work-filter {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  padding: 8px 18px;
+  border: 1px solid #333;
+  background: transparent;
+  color: #333;
+  border-radius: 4px;  /* Global-style subtle */
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background: #333;
+  color: #fff;
+}
+
+/* ===== Scroll Buttons ===== */
+.grid-prev, .grid-next {
+  padding: 10px 16px;
+  font-size: 1rem;
+  border: 1px solid #333;
+  background: transparent;
+  color: #333;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+.grid-prev:hover,
+.grid-next:hover {
+  background: #333;
+  color: #fff;
+}
+
+/* ===== Work Grid Cards ===== */
+./* ===== Work Grid Cards ===== */
+.work-item {
+  min-width: 80px;         
+  width: 320px;              /* increased from 260px → bigger card */
+  height: 380px;             /* NEW: make card taller */
+  border-radius: 10px;       /* slightly rounder */
+  padding: 16px;             /* NEW: inner spacing for a more open look */
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15); 
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  flex-shrink: 0;            /* keep fixed size */
+}
+
+.work-item:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 26px rgba(0,0,0,0.12);
+}
+
+/* Horizontal scroll grid */
+.work-grid {
+  display: flex !important;
+  overflow-x: auto !important;
+  flex-wrap: nowrap !important;
+  gap: 28px;                  /* slightly larger spacing */
+  padding: 20px 0;
+  scroll-behavior: smooth;
+}
+
+/* Hide scrollbar for clean look */
+.work-grid::-webkit-scrollbar {
+  display: none;
+}
+
+/* Controls */
+.work-grid-controls {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.work-grid-controls button {
+  justify-content: center;
+  padding: 10px 18px;
+  border: 1px solid #333;
+  background: transparent;
+  color: #333;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+.work-grid-controls button:hover {
+  background: #333;
+  color: #fff;
+}
+
+.work-item img {
+  width: 400px;
+  height: 300px;      /* choose the image height you want */
+  object-fit: cover;  /* crops the image instead of stretching */
+  border-radius: 8px; /* optional: rounded corners */
+}
+
+/* Optional: Different top/bottom spacing */
+.top-controls {
+  margin-bottom: 12px;
+}
+.bottom-controls {
+  display: flex;             /* enables flex layout */
+  justify-content: center;   /* centers horizontally */
+  align-items: center;   
+  margin-top: 12px;
+}
+.work-filter button {       /* larger, clickable area */
+  background-color: #0b35ff;  /* bright blue */
+  color: #fff;                 /* white text */
+  border: none;                /* remove border */
+         /* slightly rounded corners */
+  font-size: 1rem;
+  font-weight: 700;            /* bold text */
+  text-transform: uppercase;   /* uppercase letters */
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+  border-radius: 0;
+  padding: 4px 8px;    /* vertical and horizontal padding */
+  font-size: 12px;     /* smaller text */
+  border-radius: 0;    /* optional: remove rounded corners */
+  width: auto; 
+}
+
+.work-filter button:hover {
+  background-color: #0a2ddb;   /* slightly darker blue on hover */
+  transform: translateY(-2px); /* subtle lift */
+}
+
+
